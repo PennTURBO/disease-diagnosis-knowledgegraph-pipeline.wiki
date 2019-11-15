@@ -1,3 +1,6 @@
+
+> Showing results from 1 to 151 of 151. Query took 0.2s, today at 12:43
+
 **parent**|**parentlab**|**p**|**o**|**olab**
 :-----:|:-----:|:-----:|:-----:|:-----:
 snomed:363346000|"Malignant neoplastic disease"|snomed:associated\_finding\_of|snomed:395099008|"Cancer confirmed"
