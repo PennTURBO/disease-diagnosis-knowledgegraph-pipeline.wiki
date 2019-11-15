@@ -20,7 +20,5 @@ where {
 }
 ```
 
-> Showing results from 1 to 151 of 151. Query took 0.2s, today at 12:43
-
 gets some [[intentionally inclusive results|Unfiltered Lung Cancer Results]], some of which might surprise a clinician... like Kaposi' sarcoma of the lungs.
 
