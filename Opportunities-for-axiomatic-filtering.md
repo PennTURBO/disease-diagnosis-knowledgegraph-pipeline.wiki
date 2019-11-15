@@ -1,4 +1,4 @@
-##Searching for codes indicative of lung cancer
+## Searching for codes indicative of lung cancer
 
 ```SPARQL
 PREFIX mydata: <http://example.com/resource/>
