@@ -1,5 +1,3 @@
-Opportunities for axiomatic filtering
-
 Searching for codes indicative of **lung cancer**...
 
 ```SPARQL
