@@ -39,7 +39,9 @@ Since MonDO asserts that `snomedct:363358000` (Malignant tumor of lung) is a `sk
 - [[MonDO's clinical axioms|Query: MonDO Axioms on Lung Cancer subClasses]] would not be useful in this case
     - SNOMED's Kaposi's sarcoma of the lung is mapped directly to MonDO's lung Cancer, not some more specific variant of lung cancer
 - filtering on Query: [[SNOMED's clinical axioms|SNOMED Axioms re. Kaposi's Sarcoma of the Lung]] would be useful, but that has not been implemented yet
-    - snomed:has_associated_morphology snomed:372147008 ("Kaposi's sarcoma - category"@en)
+    - for example, exclude diseases whit the morphology "Kaposi's sarcoma - category"
+        - `?s snomed:has_associated_morphology snomed:372147008` 
+    - how to emphasize this as an outlier in a web UI?
 
 ----
 
