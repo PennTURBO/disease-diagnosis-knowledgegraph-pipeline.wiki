@@ -18,12 +18,12 @@ And there may be some inconsistency in term styles below. These different URIs a
 But the creation of a TURBO disease-to-diagnosis repository normalizes all of that to statements with a MonDO term as the subject and URIs in NCBO's style `http://purl.bioontology.org/ontology/SNOMEDCT/`.
 
 ### For example, here are the paths whose objects are an ICD code for Pulmonary Kaposi's sarcoma
-m-dbxr-snomed-shared_cui-i10
-m-dbxr-snomed-shared_cui-i9
-m-eqClass-snomed-shared_cui-i10
-m-eqClass-snomed-shared_cui-i9
-m-exMatch-snomed-shared_cui-i10
-m-exMatch-snomed-shared_cui-i9
+1. m-dbxr-snomed-shared_cui-i10
+1. m-dbxr-snomed-shared_cui-i9
+1. m-eqClass-snomed-shared_cui-i10
+1. m-eqClass-snomed-shared_cui-i9
+1. m-exMatch-snomed-shared_cui-i10
+1. m-exMatch-snomed-shared_cui-i9
 
 Also note the extent to which `skos:closeMatch` relationships are or are not "close." For example, the connection  between MonDO's lung cancer class and the UMLS CUI `C1968897` ("LUNG CANCER, PROTECTION AGAINST")
 
