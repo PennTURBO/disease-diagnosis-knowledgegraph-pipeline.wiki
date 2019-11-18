@@ -17,7 +17,7 @@ And there is also some inconsistency in the term styles. These different URIs an
 
 But the creation of a TURBO disease-to-diagnosis repository normalizes all of that to statements with a MonDO term as the subject and URIs in NCBO's style `http://purl.bioontology.org/ontology/SNOMEDCT/`.
 
-### For example, here are the paths whose objects are an ICD code for Pulmonary Kaposi's sarcoma
+### For example, here are the paths that point to an ICD code for Pulmonary Kaposi's sarcoma
 1. m-dbxr-snomed-shared_cui-i10
 1. m-dbxr-snomed-shared_cui-i9
 1. m-eqClass-snomed-shared_cui-i10
