@@ -1,3 +1,5 @@
+See [[Query: MonDO Axioms on Lung Cancer subClasses|Query: MonDO Axioms on Lung Cancer subClasses]].
+
 > Showing results from 1 to 42 of 42. Query took 0.1s, minutes ago.
 
 **md**|**mdl**|**rel**|**rell**|**dest**|**destl**
