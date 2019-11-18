@@ -31,7 +31,7 @@ Also note the extent to which `skos:closeMatch` relationships are or are not "cl
 
 Many of the current TURBO disease-diagnosis mappings spider from a SNOMED term asserted by MonDO, through its SNOMED subClasses (with no current opportunity for filtering), to the ICD terms asserted by SNOMED, and on to the ICD "subClasses" (only filtering out subclasses of ICD9 ranges, like [Chronic Obstructive Pulmonary Disease And Allied Conditions, 490-496](http://www.icd9data.com/2014/Volume1/460-519/490-496/default.htm)
 
-Since MonDO asserts that `snomedct:363358000` (Malignant tumor of lung) is a `skos:exactMatch` for `obo:MONDO_0008903` (lung cancer), and SNOMED asserts that `snomedct:109390005` (Kaposi sarcoma of lung) is a `subClassOf` `snomedct:363358000` (Malignant tumor of lung)
+The MonDO snippet below asserts that `snomedct:363358000` (Malignant tumor of lung) is a `skos:exactMatch` for `obo:MONDO_0008903` (lung cancer), and SNOMED asserts that `snomedct:109390005` (Kaposi sarcoma of lung) is a `subClassOf` `snomedct:363358000` (Malignant tumor of lung)
 
 - [[TURBO path filtering|Lung Cancer Query, avoiding SNOMED paths]] would be useful for discarding lung cancer -> Kaposi sarcoma of lung mappings
     - specifically the 6 paths listed above
