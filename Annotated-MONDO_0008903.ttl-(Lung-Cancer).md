@@ -10,7 +10,7 @@ The `MONDO_0008903.ttl` Turtle block below doesn't explicitly show MonDO's inbou
 { ?code owl:equivalentClass ?mondo }
 ```
 
-And there may be some inconsistency in term styles below. These different URIs and literals all point to the same thing:
+And there is also some inconsistency in the term styles. These different URIs and literals all mean the same thing:
 - `obo:SCTID_363358000`
 - `snomedct:363358000`
 - "SCTID:363358000"
