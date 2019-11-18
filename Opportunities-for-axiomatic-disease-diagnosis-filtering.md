@@ -20,7 +20,7 @@ where {
 }
 ```
 
-gets some [[intentionally inclusive results|Unfiltered Lung Cancer Results]], some of which might surprise a clinician... like Kaposi' sarcoma of the lungs.
+gets some [[intentionally inclusive results|All Lung Cancer Mappings]], some of which might surprise a clinician... like Kaposi' sarcoma of the lungs.
 
 [[See also this annotated accounting of Lung Cancer according to MonDO|Annotated MONDO_0008903.ttl (Lung Cancer)]]
 
