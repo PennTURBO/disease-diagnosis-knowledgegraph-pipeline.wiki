@@ -1,4 +1,4 @@
-[[Query: SNOMED Axioms re. Kaposi's Sarcoma of the Lung|Query: SNOMED Axioms re. Kaposi's Sarcoma of the Lung]]
+See [[Query: SNOMED Axioms re. Kaposi's Sarcoma of the Lung|Query: SNOMED Axioms re. Kaposi's Sarcoma of the Lung]]
 
 > Showing results from 1 to 151 of 151. Query took 0.2s, today at 12:43
 
