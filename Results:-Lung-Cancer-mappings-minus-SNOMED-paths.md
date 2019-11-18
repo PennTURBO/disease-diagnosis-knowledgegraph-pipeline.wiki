@@ -4,9 +4,11 @@ The current TURBO disease-diagnosis mapping finds 57 ICDx codes corresponding to
 
 ```R
 library(readr)
+# could have embedded the SAPRQL query
+# more self contained but longer
 unfiltered <-
   read_delim(
-    "C:/Users/Mark Miller/Downloads/query-result.tsv",
+    "C:/Users/Mark Miller/Downloads/unfiltered-sparql-query-result.tsv",
     "\t",
     escape_double = FALSE,
     trim_ws = TRUE
@@ -14,18 +16,19 @@ unfiltered <-
 
 snomed_filtered <-
   read_delim(
-    "C:/Users/Mark Miller/Downloads/query-result (1).tsv",
+    "C:/Users/Mark Miller/Downloads/snomed-filtered-sparql-query-result.tsv",
     "\t",
     escape_double = FALSE,
     trim_ws = TRUE
   )
 
-temp <-
+would_also_.be_filtered <-
   unfiltered[unfiltered$`?code` %in% setdiff(unfiltered$`?code`, snomed_filtered$`?code`) ,]
 
 length(unique(unfiltered$`?code`))
 length(unique(snomed_filtered$`?code`))
-length(unique(temp$`?code`))
+length(unique(would_also_$`?code`))
+print(would_also_.be_filtered)
 ```
 
 length(unique(unfiltered$`?code`))
@@ -37,6 +40,7 @@ length(unique(snomed_filtered$`?code`))
 length(unique(temp$`?code`))
 > [1] 9
 
+print(would_also_.be_filtered)
 
 **MonDO disease class**|**MonDO label**|**path**|**billing code**|**code label**
 :-----:|:-----:|:-----:|:-----:|:-----:
