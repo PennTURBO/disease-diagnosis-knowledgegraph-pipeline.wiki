@@ -1,4 +1,4 @@
-See query from [[Opportunities for axiomatic filtering|Opportunities for axiomatic filtering#Searching for codes indicative of lung cancer]]
+
 
 > Showing results from 1 to 151 of 151. Query took 0.2s, today at 12:43
 
