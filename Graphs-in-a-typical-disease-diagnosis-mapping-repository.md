@@ -1,10 +1,5 @@
-* The default graph
-* `http://example.com/resource/ICD10TransitiveSubClasses`
-* `http://example.com/resource/ICD9DiseaseInjuryTransitiveSubClasses`
-* `http://example.com/resource/MondoTransitiveSubClasses`
-* `http://example.com/resource/SnomedDiseaseTransitiveSubClasses`
-* `http://example.com/resource/definedIn`
-* `http://example.com/resource/filteredMondoTransitiveSubClasses`
+## Paths between diseases and codes
+
 * `http://example.com/resource/i10-eqClass-m`
 * `http://example.com/resource/i10-shared_cui-eqClass-m`
 * `http://example.com/resource/i9-eqClass-m`
@@ -29,6 +24,15 @@
 * `http://example.com/resource/m-exMatch-snomed-NLM_mappings-i9`
 * `http://example.com/resource/m-exMatch-snomed-shared_cui-i10`
 * `http://example.com/resource/m-exMatch-snomed-shared_cui-i9`
+## Other kinds of named graphs
+
+* The default graph
+* `http://example.com/resource/ICD10TransitiveSubClasses`
+* `http://example.com/resource/ICD9DiseaseInjuryTransitiveSubClasses`
+* `http://example.com/resource/MondoTransitiveSubClasses`
+* `http://example.com/resource/SnomedDiseaseTransitiveSubClasses`
+* `http://example.com/resource/definedIn`
+* `http://example.com/resource/filteredMondoTransitiveSubClasses`
 * `http://example.com/resource/materializedCui`
 * `http://example.com/resource/materializedMondoAxioms`
 * `http://example.com/resource/rewrites`
