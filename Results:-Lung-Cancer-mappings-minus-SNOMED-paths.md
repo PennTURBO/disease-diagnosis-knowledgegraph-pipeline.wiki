@@ -1,6 +1,6 @@
 See [[Lung Cancer Query, avoiding SNOMED paths |Lung Cancer Query, avoiding SNOMED paths]]
 
-The current TURBO disease-diagnosis mapping finds 57 ICDx codes corresponding to MonDO's lung cancer term. Five of those are variants of Kaposi's sarcoma of the lung (ICD9CM:176.4 and ICD10CM:C46.5*). All of those can be eliminated by excluding paths that traverse SNOMED. That exclusion also eliminates four variants of 'Secondary malignant neoplasm of lung' (ICD10CM:C78.0*)
+The current TURBO disease-diagnosis mapping finds 57 ICDx codes with paths to MonDO's lung cancer class. Five of those are variants of Kaposi's sarcoma of the lung (ICD9CM:176.4 and ICD10CM:C46.5*). All of those can be eliminated by excluding paths that traverse SNOMED. That exclusion also eliminates four variants of 'Secondary malignant neoplasm of lung' (ICD10CM:C78.0*) but nothing else. How can we help users make filtering choices that have the most desirable impact?
 
 ```R
 library(readr)
