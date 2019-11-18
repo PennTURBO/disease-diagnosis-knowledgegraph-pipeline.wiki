@@ -1,4 +1,4 @@
-[[Query: MonDO Axioms on Lung Cancer subClasses|Query: MonDO Axioms on Lung Cancer subClasses]].
+See [[Results: MonDO Lung Cancer subClasss Axioms|Results: MonDO Lung Cancer subClasss Axioms]].
 
 ```SPARQL
 PREFIX mydata: <http://example.com/resource/>
