@@ -1,3 +1,7 @@
+See query from [[Opportunities for axiomatic filtering|Searching for codes indicative of lung cancer]]
+
+> Showing results from 1 to 437 of 437. Query took 0.3s, minutes ago
+
 **md**|**mdl**|**route**|**code**|**codelab**
 :-----:|:-----:|:-----:|:-----:|:-----:
 obo:MONDO_0008903|lung cancer|mydata:m-dbxr-snomed-shared_cui-i10|ICD10CM:C78.02|Secondary malignant neoplasm of left lung
