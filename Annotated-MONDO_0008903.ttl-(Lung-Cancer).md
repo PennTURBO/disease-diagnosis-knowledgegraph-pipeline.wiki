@@ -4,7 +4,7 @@ It's intended as background for understanding a TURBO disease-diagnosis mapping 
 
 ## Disclaimers
 
-The Turtle block below doesn't explicitly show MonDO's inbound triples like
+The `MONDO_0008903.ttl` Turtle block below doesn't explicitly show MonDO's inbound triples like
 
 ```SPARQL
 { ?code owl:equivalentClass ?mondo }
