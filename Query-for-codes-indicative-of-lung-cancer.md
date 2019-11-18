@@ -20,7 +20,7 @@ where {
 }
 ```
 
-returns some [[intentionally inclusive results|All Lung Cancer Mappings]], some of which might surprise a clinician... like Kaposi' sarcoma of the lungs.
+returns some [[intentionally inclusive results|Results: All TURBO Lung Cancer Mappings (MonDO to ICD)]], some of which might surprise a clinician... like Kaposi' sarcoma of the lungs.
 
 [[See also this annotated accounting of Lung Cancer according to MonDO|Annotated MONDO_0008903.ttl (Lung Cancer)]]
 
