@@ -33,7 +33,7 @@ Many of the current TURBO disease-diagnosis mappings spider from a SNOMED term a
 
 Since MonDO asserts that `snomedct:363358000` (Malignant tumor of lung) is a `skos:exactMatch` for `obo:MONDO_0008903` (lung cancer), and SNOMED asserts that `snomedct:109390005` (Kaposi sarcoma of lung) is a `subClassOf` `snomedct:363358000` (Malignant tumor of lung)
 
-- TURBO path filtering would be useful for discarding lung cancer -> Kaposi sarcoma of lung mappings
+- [[TURBO path filtering|Lung Cancer Query, avoiding SNOMED paths]] would be useful for discarding lung cancer -> Kaposi sarcoma of lung mappings
     - specifically the 6 paths listed above
     - see also this [[list of all named graphs, which includes all paths| Graphs in a typical disease diagnosis mapping repository]]
 - [[MonDO's clinical axioms|Query: MonDO Axioms on Lung Cancer subClasses]] would not be useful in this case
