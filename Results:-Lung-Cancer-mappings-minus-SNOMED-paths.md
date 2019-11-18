@@ -22,13 +22,13 @@ snomed_filtered <-
     trim_ws = TRUE
   )
 
-would_also_.be_filtered <-
+would_also_be_filtered <-
   unfiltered[unfiltered$`?code` %in% setdiff(unfiltered$`?code`, snomed_filtered$`?code`) ,]
 
 length(unique(unfiltered$`?code`))
 length(unique(snomed_filtered$`?code`))
 length(unique(would_also_$`?code`))
-print(would_also_.be_filtered)
+print(would_also_be_filtered )
 ```
 
 length(unique(unfiltered$`?code`))
@@ -40,7 +40,7 @@ length(unique(snomed_filtered$`?code`))
 length(unique(temp$`?code`))
 > [1] 9
 
-print(would_also_.be_filtered)
+print(would_also_be_filtered )
 
 **MonDO disease class**|**MonDO label**|**path**|**billing code**|**code label**
 :-----:|:-----:|:-----:|:-----:|:-----:
