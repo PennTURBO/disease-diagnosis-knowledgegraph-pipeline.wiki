@@ -1,3 +1,5 @@
+[[Query: MonDO Axioms on Lung Cancer subClasses|Query: MonDO Axioms on Lung Cancer subClasses]].
+
 ```SPARQL
 PREFIX mydata: <http://example.com/resource/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
