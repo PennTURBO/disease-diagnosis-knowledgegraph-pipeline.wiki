@@ -1,4 +1,4 @@
-[[See Results:  SNOMED Axioms about Kaposi's Sarcoma of the Lung|Results:  SNOMED Axioms about Kaposi's Sarcoma of the Lung]]
+See  [[Results:  SNOMED Axioms about Kaposi's Sarcoma of the Lung|Results:  SNOMED Axioms about Kaposi's Sarcoma of the Lung]]
 
 ```SPARQL
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
