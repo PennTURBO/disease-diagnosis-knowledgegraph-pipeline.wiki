@@ -1,4 +1,4 @@
-[[See Opportunities for axiomatic filtering|Opportunities for axiomatic filtering]]
+[[See Query for SNOMED Axioms about Kaposi's Sarcoma of the Lung|Query for SNOMED Axioms about Kaposi's Sarcoma of the Lung]]
 
 > Showing results from 1 to 151 of 151. Query took 0.2s, today at 12:43
 
