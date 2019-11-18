@@ -35,7 +35,7 @@ Since MonDO asserts that `snomedct:363358000` (Malignant tumor of lung) is a `sk
 
 - TURBO path filtering would be useful for discarding lung cancer -> Kaposi sarcoma of lung mappings
     - specificallym the 
-- MonDO's clinical axioms would not be useful in this case
+- [[MonDO's clinical axioms|Query: MonDO Axioms on Lung Cancer subClasses]] would not be useful in this case
     - SNOMED's Kaposi's sarcoma of the lung is mapped directly to MonDO's lung Cancer, not some more specific variant of lung cancer
 - filtering on SNOMED's clinical axioms would be useful, but that has not been implemented yet
     - snomed:has_associated_morphology snomed:372147008 ("Kaposi's sarcoma - category"@en)
