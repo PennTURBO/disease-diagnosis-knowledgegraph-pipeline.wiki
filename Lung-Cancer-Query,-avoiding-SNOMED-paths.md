@@ -1,3 +1,5 @@
+See [[Results: Lung Cancer mappings minus SNOMED paths |Results: Lung Cancer mappings minus SNOMED paths]]
+
 ```SPARQL
 PREFIX mydata: <http://example.com/resource/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
